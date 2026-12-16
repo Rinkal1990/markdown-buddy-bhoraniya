@@ -1,0 +1,21 @@
+---
+title: "Stock Price Analysis"
+author: "Rinkal Bhoraniya"
+output: html_document
+---
+## Purpose
+This document shows a simple R script that calculates basic statistics for stock prices.
+
+## Inputs
+A small set of sample closing prices typed directly in the script.
+
+## Outputs
+Mean, median, and standard deviation of the prices.
+
+## R Code
+```{r}
+prices <- c(150, 152, 149, 155, 158)
+mean(prices)
+median(prices)
+sd(prices)
+```
